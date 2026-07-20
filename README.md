@@ -52,7 +52,7 @@
 
 ## 📫 Connect With Me
 
-📧 Email: your-email@example.com
+📧 Email:marianancy.official@gmail.com
 
 💼 LinkedIn:
 https://www.linkedin.com/in/your-profile
